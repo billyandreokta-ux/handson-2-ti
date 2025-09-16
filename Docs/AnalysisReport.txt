@@ -1,0 +1,49 @@
+   Bagian A
+1. a.) 2number tidak bisa karena karena untuk nama kelas harus diawali dengan huruf
+   b.) Tidak boleh menggunakan spasi untuk nama kelas jadi lebih baik digabungkan dalam 1 kata saja
+   c.) Tidak boleh menggunakan keyword sintax java untuk nama kelas, kalau ada nama kelas yang sama denan syntax java(class, int,dll), lebih baik menggunakan capital untuk nama kelas untuk membedakan dari syntax java
+
+2. a.) namaLengkapMahasiswa
+   b.) StatusAktifKuliah
+   c.) AlamatRumah
+   variabel2 tersebut menggunakan camelclass dengan baik karena menghapus spasi dan menyatukan beberapa kata menjadi 1 kata sesuat ketentuan dalam camelclass
+
+   3. File akan error/ tidak terbaca, dikarenakan ini termasuk case sensitive yang mengharuskan nama class/file sama persis dari huruf ke hurufnya
+
+
+   Bagian B
+1. Jika menggunakan "double" kita dapat menerima hasil dengan koma, apabila bilangan tidak bulat,(bisa menggunakan desimal)
+   tetapi bila menggunakan "int" kita hanya dapat memperoleh bilangan bulat, jika hasilnya desimal maka akan dibulatkan/ tidak terbaca
+      - double
+       10/4 = 2.5
+      - int
+       10/4 = 2
+
+2. Data loss paling signifikan terjadi pada detik ke milidetik
+   Waktu Awal (Milidetik): 1234.567
+   Waktu setelah dikonversi (detik): 1
+   data loss: 234.567
+
+
+3. Hasislnya adalah error, byte punya nilai maksimal 127 jadi ketika di input 300 maka dia akan error karena diluar kapasitas batas yang dimiliki byte
+
+4. konversi Rupiah ke Dollar adalah yang paling berisiko salah
+  - Karena uang butuh ketelitian tinggi (harus pas sampai ke angka desimal).
+  - Tipe data double hanya bisa menyimpan angka dengan batas tertentu, sehingga angka bisa dibulatkan otomatis tanpa kita sadari.
+  - Akibatnya, hasil konversi bisa sedikit meleset.
+
+   System.out.print("Masukkan rupiah: ");
+                  double rupiah = scanner.nextDouble();
+                  double dollar = rupiah / 15000;
+                  System.out.println(rupiah + " rupiah = " + dollar + " dollar");
+                  break;
+
+Bagian C
+1. nextLine() → untuk teks lengkap (nama, NIM).
+   nextInt() → untuk angka bulat (umur).
+   nextDouble() → untuk angka pecahan dengan presisi tinggi (IPK).
+   nextFloat() → untuk angka desimal sederhana (tinggi badan).
+   nextBoolean() → untuk pilihan ya/tidak (status aktif).
+
+2. jika diinput nilai diluar angka (0-100) maka dia akan melooping kembali hingga kita memasukan data yang benar, dia akan melooping dan terus meminta kita menginput nilai yang benar
+   jika kita memasuka data yang diluar ketentuan maka pembacaan data tidak akan lanjut ke input selanjutnya, tetapi akan stuck melooping terus disitu.
